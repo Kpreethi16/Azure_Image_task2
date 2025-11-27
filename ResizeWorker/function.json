@@ -1,0 +1,11 @@
+{
+  "bindings": [
+    {
+      "type": "queueTrigger",
+      "name": "msg",
+      "queueName": "image-jobs",
+      "connection": "AzureWebJobsStorage",
+      "direction": "in"
+    }
+  ]
+}
